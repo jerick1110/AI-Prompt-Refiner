@@ -1,0 +1,6 @@
+{
+  "name": "Goldman Prompt Refiner",
+  "description": "Precision engineering and optimization for AI prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
